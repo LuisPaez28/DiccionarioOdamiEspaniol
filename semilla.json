@@ -1,0 +1,30 @@
+{
+  "odami_entry": "oidhaga",
+  "source_id": "vocabulario_rivas_p94",
+  "grammar_class": "verbo_existencial",
+  "definitions": [
+    {
+      "spanish": "vivir",
+      "context": "habitar en un lugar"
+    },
+    {
+      "spanish": "hay",
+      "context": "existencia (haber)"
+    }
+  ],
+  "morphology": {
+    "root": "oida",
+    "suffixes_found_in_corpus": [
+      { "suffix": "-ka", "function": "estativo" },
+      { "suffix": "-tadai", "function": "pasado_remoto" },
+      { "suffix": "-na", "function": "reportativo (dicen que...)" } 
+    ]
+  },
+  "examples": [
+    {
+      "odami": "Oidakatadai imo tikosili",
+      "spanish": "Vivía un grillo",
+      "ref": "42_Tepehuano_Cuento_Grillo"
+    }
+  ]
+}
